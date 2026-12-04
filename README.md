@@ -52,6 +52,7 @@ Your best score, settings and Hall of Fame live in `settings.json` **next to the
 </td>
 </tr>
 </table>
+
 ---
 
 ## Credits
